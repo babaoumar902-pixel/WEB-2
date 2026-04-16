@@ -1,0 +1,9 @@
+body{background-color: brown;}
+.A{display: flex;justify-content: space-around;}
+.B{border: 2px solid white;height: 300px;width: 45%;}
+.C{border: 2px solid white;height: 300px;width: 45%;}
+.D{margin: 40px auto; border: 2px solid white;height: 300px;width: 95%;}
+.E{width: 95%;display: flex; justify-content: space-around;margin: 0% auto;}
+.F{border: 2px solid white;height: 250px;width: 30%;}
+.G{border: 2px solid white;height: 250px;width: 30%;}
+.H{border: 2px solid white;height: 250px;width: 30%;}

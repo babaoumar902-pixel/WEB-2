@@ -1,0 +1,28 @@
+body{background-color: black;
+
+}
+.main{
+    height: auto;
+    width: 400px; 
+    margin: auto; 
+    padding: 15px; background-color: antiquewhite;
+}
+.form{
+    
+}
+.firste_section{
+    text-align: center;
+    margin-bottom: 0.1rem;
+}
+.firste_section h1{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.firste_hr{
+    width: 50%;
+    height: 1.5px;
+    bottom: none;
+    margin:10xp auto ;
+    background-color: black;
+}
+

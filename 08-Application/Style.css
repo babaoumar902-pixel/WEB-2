@@ -1,0 +1,73 @@
+body {
+  background-color: blue;
+}
+.Content2rectangle {
+  display: flex;
+  justify-content: space-around;
+  margin: 60px auto;
+}
+.rectangle {
+  width: 45%;
+
+  border: 2px solid white;
+}
+.R3 {
+  height: 400px;
+}
+.R4 {
+  height: 300px;
+  border-radius: 12px;
+}
+.carré {
+  border: 2px solid white;
+  width: 95%;
+  margin: 40px;
+}
+.content3rectangle {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px auto;
+}
+.A {
+  width: 30%;
+  height: 250px;
+  border: 2px solid white;
+  border-radius: 12px;
+}
+.R2 {
+  height: 500px;
+}
+.R1 {
+  height: 200px;
+}
+.contentcercle {
+  display: flex;
+  justify-content: space-around;
+}
+.cercle {
+  width: 300px;
+  height: 300px;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+.contentrectanglecercle {
+  display: flex;
+  justify-content: space-around;
+  margin: 50px auto;
+}
+.C {
+  border: 2px solid white;
+  width: 45%;
+  height: 250px;
+  border-radius: 13px;
+}
+.D {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+footer {
+  height: 80px;
+  background: linear-gradient(335deg, red, yellow);
+}

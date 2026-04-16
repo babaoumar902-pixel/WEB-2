@@ -1,0 +1,6 @@
+body{background-color: solid white;}
+.rectanglecercle{display: flex;justify-content: space-around;border: 12px solid white;}
+.D { width: 50px;height: 20px;border-radius: 50%;border: 2px solid black;margin-top: 20% auto;}
+.C{border: 2px solid black;width: 5%;height: 20px;border-radius: 13px;}
+.C{border: 2px solid black;width: 5%;height: 20px;border-radius: 13px;}
+.C{border: 2px solid black;width: 5%;height: 20px;border-radius: 13px;}
